@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Rishika Agnihotri 👋
 
-<!--
-**07rishika/07rishika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate with a strong foundation in programming, software development, and problem-solving. Passionate about building scalable applications, learning new technologies, and applying engineering concepts to real-world challenges.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Software Development Intern at CRIS (Centre for Railway Information Systems)
+
+## Currently Learning
+
+* Data Structures & Algorithms
+* System Design
+* Software Engineering Best Practices
+
+## Technical Skills
+
+* Java
+* Python
+* SQL
+* Spring Boot
+* Angular
+* Git & GitHub
+* REST APIs
+* MySQL
+* MongoDB
+
+## Interests
+
+* Software Development
+* Backend Engineering
+* Full Stack Development
+* Database Systems
+* Problem Solving
+
+## Goal
+
+Seeking opportunities to contribute, learn, and grow as a technology professional while building impactful software solutions.
